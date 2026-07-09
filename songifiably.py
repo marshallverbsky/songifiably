@@ -90,7 +90,7 @@ for i, chunk in enumerate(chunks):
             stderr.flush()
 
 
-    savepath = Path(f"/home/mverbsky/media/music/{artist}/{album}/{song}.mp3")
+    savepath = Path(f"/home/user/example/music/{artist}/{album}/{song}.mp3")
     savepath.parent.mkdir(parents=True, exist_ok=True)
 
     print(f"Exporting chunk{i}.mp3 as {song} from {album} by {artist}")
